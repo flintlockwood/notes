@@ -1,0 +1,33 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="pxFv6gSdV20siYEJsuFT">
+    <mxGraphModel dx="1704" dy="953" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="uxK4vFBI9wWBe8hHugg1-0" />
+        <mxCell id="uxK4vFBI9wWBe8hHugg1-1" parent="uxK4vFBI9wWBe8hHugg1-0" />
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-1" edge="1" parent="uxK4vFBI9wWBe8hHugg1-1" source="1cCc9n5V5LHAq_OIPC2a-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-0" parent="uxK4vFBI9wWBe8hHugg1-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-2" parent="uxK4vFBI9wWBe8hHugg1-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="ATTAKA" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-3" parent="uxK4vFBI9wWBe8hHugg1-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="MELAHIN" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-4" parent="uxK4vFBI9wWBe8hHugg1-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="KERINDINGAN" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-5" parent="uxK4vFBI9wWBe8hHugg1-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="SERANG" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="1cCc9n5V5LHAq_OIPC2a-6" parent="uxK4vFBI9wWBe8hHugg1-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="SANTAN" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="660" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
